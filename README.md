@@ -14,7 +14,7 @@ The Docker image installs FFmpeg automatically. No terminal commands are needed 
 - SRT: 5 MB; TXT: 5 MB.
 - Files are stored temporarily for processing, then removed after the WAV response completes. Abandoned sessions are cleaned after a 2-hour TTL when the next request arrives.
 - Session metadata is held in process memory. The service uses one Uvicorn worker; do not scale to multiple instances without shared storage/session state.
-- Use an always-on paid Render instance for reliable processing. Free instances may sleep and have cold starts.
+- Render plan is set to Free. Free instances may sleep, have cold starts, limited CPU/RAM, and may restart during long jobs. Very long audio processing is therefore not guaranteed on Free.
 
 ## Alignment limitation
 The supplied engine estimates speech segments from silence detection and Tamil text chunk lengths. It does not perform speech recognition. Separate Tamil spoken parts using commas or new lines in the TXT, in SRT cue order. Review flagged lines before export.
