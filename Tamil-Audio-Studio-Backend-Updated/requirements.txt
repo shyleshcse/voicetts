@@ -1,5 +1,0 @@
-fastapi==0.115.12
-uvicorn[standard]==0.34.2
-python-multipart==0.0.20
-numpy==2.2.5
-soundfile==0.13.1
