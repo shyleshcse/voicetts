@@ -3,7 +3,7 @@ services:
     name: tamil-audio-studio-api
     runtime: docker
     rootDir: Tamil-Audio-Studio-Render
-    plan: starter
+    plan: free
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /api/health
