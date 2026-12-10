@@ -2,6 +2,7 @@ services:
   - type: web
     name: tamil-audio-studio-api
     runtime: docker
+    rootDir: Tamil-Audio-Studio-Render
     plan: starter
     dockerfilePath: ./Dockerfile
     dockerContext: .
